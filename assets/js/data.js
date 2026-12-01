@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-01T02:12:57Z",
+  "updatedAt": "2026-12-01T19:25:10Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,50 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-558b84bcdd98977445",
+      "provider": "openai",
+      "date": "2026-12-01",
+      "category": "Company",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-b9d92a05112f6a08fb",
+      "provider": "gemini",
+      "date": "2026-12-01",
+      "category": "API update",
+      "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-454cbf7ff889c8a698",
+      "provider": "gemini",
+      "date": "2026-12-01",
+      "category": "API update",
+      "title": "Gemini 2.5 Pro deprecation and automatic routing",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-41438a0fc30fa6c015",
+      "provider": "gemini",
+      "date": "2026-12-01",
+      "category": "API update",
+      "title": "Gemini 2.5 Flash deprecation and automatic routing",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
     {
       "id": "auto-openai-03d497b03770ccd171",
       "provider": "openai",
@@ -4179,7 +4223,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-01T02:12:57Z",
+    "generatedAt": "2026-12-01T19:25:10Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4187,9 +4231,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-01T02:12:56Z",
+        "checkedAt": "2026-12-01T19:25:09Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T02:12:56Z",
+        "lastSuccessAt": "2026-12-01T19:25:09Z",
         "records": 100,
         "error": null
       },
@@ -4198,9 +4242,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-01T02:12:56Z",
+        "checkedAt": "2026-12-01T19:25:09Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T02:12:56Z",
+        "lastSuccessAt": "2026-12-01T19:25:09Z",
         "records": 24,
         "error": null
       },
@@ -4209,9 +4253,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-01T02:12:56Z",
+        "checkedAt": "2026-12-01T19:25:10Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T02:12:56Z",
+        "lastSuccessAt": "2026-12-01T19:25:10Z",
         "records": 100,
         "error": null
       },
@@ -4220,9 +4264,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-01T02:12:57Z",
+        "checkedAt": "2026-12-01T19:25:10Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T02:12:57Z",
+        "lastSuccessAt": "2026-12-01T19:25:10Z",
         "records": 74,
         "error": null
       }

@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-11-26T09:33:30Z",
+  "updatedAt": "2026-12-01T02:12:57Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,39 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-03d497b03770ccd171",
+      "provider": "openai",
+      "date": "2026-11-30",
+      "category": "News",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-8a0d28018f59c0d05d",
+      "provider": "openai",
+      "date": "2026-11-30",
+      "category": "Company",
+      "title": "People must remain in control of the future",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-b1be7dbd4cdf6a9388",
+      "provider": "openai",
+      "date": "2026-11-30",
+      "category": "News",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-a6fa42300c758ba26a",
       "provider": "openai",
@@ -4146,7 +4179,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-11-26T09:33:30Z",
+    "generatedAt": "2026-12-01T02:12:57Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4154,9 +4187,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-11-26T09:33:29Z",
+        "checkedAt": "2026-12-01T02:12:56Z",
         "status": "ok",
-        "lastSuccessAt": "2026-11-26T09:33:29Z",
+        "lastSuccessAt": "2026-12-01T02:12:56Z",
         "records": 100,
         "error": null
       },
@@ -4165,9 +4198,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-11-26T09:33:29Z",
+        "checkedAt": "2026-12-01T02:12:56Z",
         "status": "ok",
-        "lastSuccessAt": "2026-11-26T09:33:29Z",
+        "lastSuccessAt": "2026-12-01T02:12:56Z",
         "records": 24,
         "error": null
       },
@@ -4176,9 +4209,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-11-26T09:33:29Z",
+        "checkedAt": "2026-12-01T02:12:56Z",
         "status": "ok",
-        "lastSuccessAt": "2026-11-26T09:33:29Z",
+        "lastSuccessAt": "2026-12-01T02:12:56Z",
         "records": 100,
         "error": null
       },
@@ -4187,9 +4220,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-11-26T09:33:30Z",
+        "checkedAt": "2026-12-01T02:12:57Z",
         "status": "ok",
-        "lastSuccessAt": "2026-11-26T09:33:30Z",
+        "lastSuccessAt": "2026-12-01T02:12:57Z",
         "records": 74,
         "error": null
       }

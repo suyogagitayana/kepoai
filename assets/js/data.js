@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-01T19:25:10Z",
+  "updatedAt": "2026-12-02T16:11:04Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,17 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-1f07341ce74df028d4",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "News",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-558b84bcdd98977445",
       "provider": "openai",
@@ -3555,6 +3566,15 @@ window.MODEL_WATCH_DATA = {
   ],
   "resets": [
     {
+      "date": "2026-12-02T04:44:12Z",
+      "type": "Global reset",
+      "title": "Codex global reset announcement",
+      "source": "AI IDE List archive",
+      "url": "https://aiidelist.com/codex-reset#2127987172976529572",
+      "announcementUrl": "https://x.com/thsottiaux/status/2127987172976529572",
+      "note": "Archived X post. Third-party archive; confirm timing and eligibility in the original announcement."
+    },
+    {
       "date": "2026-11-26T07:26:16Z",
       "type": "Banked reset",
       "title": "Codex banked reset announcement",
@@ -4223,7 +4243,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-01T19:25:10Z",
+    "generatedAt": "2026-12-02T16:11:04Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4231,9 +4251,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-01T19:25:09Z",
+        "checkedAt": "2026-12-02T16:11:02Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T19:25:09Z",
+        "lastSuccessAt": "2026-12-02T16:11:02Z",
         "records": 100,
         "error": null
       },
@@ -4242,9 +4262,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-01T19:25:09Z",
+        "checkedAt": "2026-12-02T16:11:02Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T19:25:09Z",
+        "lastSuccessAt": "2026-12-02T16:11:02Z",
         "records": 24,
         "error": null
       },
@@ -4253,9 +4273,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-01T19:25:10Z",
+        "checkedAt": "2026-12-02T16:11:02Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T19:25:10Z",
+        "lastSuccessAt": "2026-12-02T16:11:02Z",
         "records": 100,
         "error": null
       },
@@ -4264,10 +4284,10 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-01T19:25:10Z",
+        "checkedAt": "2026-12-02T16:11:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-01T19:25:10Z",
-        "records": 74,
+        "lastSuccessAt": "2026-12-02T16:11:04Z",
+        "records": 75,
         "error": null
       }
     ]

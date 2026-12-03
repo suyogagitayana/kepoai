@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-02T16:11:04Z",
+  "updatedAt": "2026-12-03T18:13:52Z",
   "providers": [
     {
       "id": "openai",
@@ -55,6 +55,105 @@ window.MODEL_WATCH_DATA = {
   ],
   "updates": [
     {
+      "id": "auto-openai-05d97fad1c056e0895",
+      "provider": "openai",
+      "date": "2026-12-03",
+      "category": "News",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-bfb2ae2f26ca51a20b",
+      "provider": "openai",
+      "date": "2026-12-03",
+      "category": "News",
+      "title": "How we measure alignment",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-56fdab557386b2e897",
+      "provider": "gemini",
+      "date": "2026-12-03",
+      "category": "API update",
+      "title": "Mid-conversation system instructions (Public Preview)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-03-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-4c2d349a3d0b3fda6a",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "Research",
+      "title": "The demand for frontier intelligence",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-47c50967772518aa98",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "Company",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-b22649325b80a037f6",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "News",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-c56bf623bd191351a2",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "Security",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-f3558a878c54c62703",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "News",
+      "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-9ff438d98d35a0d445",
+      "provider": "openai",
+      "date": "2026-12-02",
+      "category": "News",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-1f07341ce74df028d4",
       "provider": "openai",
       "date": "2026-12-02",
@@ -63,6 +162,39 @@ window.MODEL_WATCH_DATA = {
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-f2f445867441ec3041",
+      "provider": "gemini",
+      "date": "2026-12-02",
+      "category": "API update",
+      "title": "Gemini 4 Live Translate (gemini-4-live-translate)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-e0de18af0912ccb1b1",
+      "provider": "gemini",
+      "date": "2026-12-02",
+      "category": "API update",
+      "title": "Gemini 4 Live (gemini-4-live)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-02-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-cbd472b16b5ec96a95",
+      "provider": "claude",
+      "date": "2026-12-02",
+      "category": "News",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": "Anthropic",
       "automatic": true
     },
     {
@@ -82,6 +214,17 @@ window.MODEL_WATCH_DATA = {
       "date": "2026-12-01",
       "category": "API update",
       "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-c61eb7ae88a37172fc",
+      "provider": "gemini",
+      "date": "2026-12-01",
+      "category": "API update",
+      "title": "Gemini 4 Argon deprecation",
       "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
       "source": "Gemini API release notes",
@@ -388,7 +531,7 @@ window.MODEL_WATCH_DATA = {
       "id": "auto-openai-dfa07a762681be87c3",
       "provider": "openai",
       "date": "2026-11-18",
-      "category": "Safety",
+      "category": "News",
       "title": "Managing frontier AI risk: From training to deployment",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
@@ -553,7 +696,7 @@ window.MODEL_WATCH_DATA = {
       "id": "auto-openai-2e7ab2c578b14a6b62",
       "provider": "openai",
       "date": "2026-11-16",
-      "category": "Safety",
+      "category": "News",
       "title": "Strengthening the fight against online child sexual abuse with new tools and support",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/strengthening-online-child-safety",
@@ -575,7 +718,7 @@ window.MODEL_WATCH_DATA = {
       "id": "auto-openai-3122bd69bac4d2b421",
       "provider": "openai",
       "date": "2026-11-16",
-      "category": "Safety",
+      "category": "News",
       "title": "Our first phase of embedded assessments",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
@@ -916,7 +1059,7 @@ window.MODEL_WATCH_DATA = {
       "id": "auto-openai-8cbf3e8363b3a3fec7",
       "provider": "openai",
       "date": "2026-11-09",
-      "category": "Safety",
+      "category": "News",
       "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/control-room",
@@ -3566,6 +3709,15 @@ window.MODEL_WATCH_DATA = {
   ],
   "resets": [
     {
+      "date": "2026-12-03T07:47:17Z",
+      "type": "Global reset",
+      "title": "Codex global reset announcement",
+      "source": "AI IDE List archive",
+      "url": "https://aiidelist.com/codex-reset#2128395632465576043",
+      "announcementUrl": "https://x.com/thsottiaux/status/2128395632465576043",
+      "note": "Archived X post. Third-party archive; confirm timing and eligibility in the original announcement."
+    },
+    {
       "date": "2026-12-02T04:44:12Z",
       "type": "Global reset",
       "title": "Codex global reset announcement",
@@ -4243,7 +4395,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-02T16:11:04Z",
+    "generatedAt": "2026-12-03T18:13:52Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4251,9 +4403,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-02T16:11:02Z",
+        "checkedAt": "2026-12-03T18:13:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-02T16:11:02Z",
+        "lastSuccessAt": "2026-12-03T18:13:52Z",
         "records": 100,
         "error": null
       },
@@ -4262,9 +4414,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-02T16:11:02Z",
+        "checkedAt": "2026-12-03T18:13:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-02T16:11:02Z",
+        "lastSuccessAt": "2026-12-03T18:13:52Z",
         "records": 24,
         "error": null
       },
@@ -4273,9 +4425,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-02T16:11:02Z",
+        "checkedAt": "2026-12-03T18:13:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-02T16:11:02Z",
+        "lastSuccessAt": "2026-12-03T18:13:52Z",
         "records": 100,
         "error": null
       },
@@ -4284,10 +4436,10 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-02T16:11:04Z",
+        "checkedAt": "2026-12-03T18:13:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-02T16:11:04Z",
-        "records": 75,
+        "lastSuccessAt": "2026-12-03T18:13:52Z",
+        "records": 76,
         "error": null
       }
     ]

@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-04T19:07:50Z",
+  "updatedAt": "2026-12-05T01:50:04Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,17 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-d7e985d7d71f6a856f",
+      "provider": "openai",
+      "date": "2026-12-04",
+      "category": "News",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-ad62dc62d073946587",
       "provider": "openai",
@@ -4428,7 +4439,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-04T19:07:50Z",
+    "generatedAt": "2026-12-05T01:50:04Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4436,9 +4447,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-04T19:07:50Z",
+        "checkedAt": "2026-12-05T01:50:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-04T19:07:50Z",
+        "lastSuccessAt": "2026-12-05T01:50:04Z",
         "records": 100,
         "error": null
       },
@@ -4447,9 +4458,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-04T19:07:50Z",
+        "checkedAt": "2026-12-05T01:50:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-04T19:07:50Z",
+        "lastSuccessAt": "2026-12-05T01:50:04Z",
         "records": 24,
         "error": null
       },
@@ -4458,9 +4469,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-04T19:07:50Z",
+        "checkedAt": "2026-12-05T01:50:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-04T19:07:50Z",
+        "lastSuccessAt": "2026-12-05T01:50:04Z",
         "records": 100,
         "error": null
       },
@@ -4469,9 +4480,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-04T19:07:50Z",
+        "checkedAt": "2026-12-05T01:50:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-04T19:07:50Z",
+        "lastSuccessAt": "2026-12-05T01:50:04Z",
         "records": 76,
         "error": null
       }

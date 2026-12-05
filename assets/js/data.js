@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-05T01:50:04Z",
+  "updatedAt": "2026-12-05T19:17:53Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,28 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-83310263600ef2bd07",
+      "provider": "openai",
+      "date": "2026-12-05",
+      "category": "Security",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-308d8b188b67328057",
+      "provider": "claude",
+      "date": "2026-12-05",
+      "category": "News",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic",
+      "automatic": true
+    },
     {
       "id": "auto-openai-d7e985d7d71f6a856f",
       "provider": "openai",
@@ -4439,7 +4461,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-05T01:50:04Z",
+    "generatedAt": "2026-12-05T19:17:53Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4447,9 +4469,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-05T01:50:04Z",
+        "checkedAt": "2026-12-05T19:17:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T01:50:04Z",
+        "lastSuccessAt": "2026-12-05T19:17:52Z",
         "records": 100,
         "error": null
       },
@@ -4458,9 +4480,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-05T01:50:04Z",
+        "checkedAt": "2026-12-05T19:17:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T01:50:04Z",
+        "lastSuccessAt": "2026-12-05T19:17:52Z",
         "records": 24,
         "error": null
       },
@@ -4469,9 +4491,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-05T01:50:04Z",
+        "checkedAt": "2026-12-05T19:17:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T01:50:04Z",
+        "lastSuccessAt": "2026-12-05T19:17:52Z",
         "records": 100,
         "error": null
       },
@@ -4480,9 +4502,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-05T01:50:04Z",
+        "checkedAt": "2026-12-05T19:17:53Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T01:50:04Z",
+        "lastSuccessAt": "2026-12-05T19:17:53Z",
         "records": 76,
         "error": null
       }

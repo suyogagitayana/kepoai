@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-09T00:10:39Z",
+  "updatedAt": "2026-12-09T11:29:42Z",
   "providers": [
     {
       "id": "openai",
@@ -85,6 +85,17 @@ window.MODEL_WATCH_DATA = {
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-6a122fdf18058cb885",
+      "provider": "gemini",
+      "date": "2026-12-08",
+      "category": "API update",
+      "title": "Managed Agents Dashboard in Google AI Studio",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "source": "Gemini API release notes",
       "automatic": true
     },
     {
@@ -4505,7 +4516,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-09T00:10:39Z",
+    "generatedAt": "2026-12-09T11:29:42Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4513,9 +4524,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-09T00:10:39Z",
+        "checkedAt": "2026-12-09T11:29:41Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T00:10:39Z",
+        "lastSuccessAt": "2026-12-09T11:29:41Z",
         "records": 100,
         "error": null
       },
@@ -4524,9 +4535,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-09T00:10:39Z",
+        "checkedAt": "2026-12-09T11:29:41Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T00:10:39Z",
+        "lastSuccessAt": "2026-12-09T11:29:41Z",
         "records": 24,
         "error": null
       },
@@ -4535,9 +4546,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-09T00:10:39Z",
+        "checkedAt": "2026-12-09T11:29:41Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T00:10:39Z",
+        "lastSuccessAt": "2026-12-09T11:29:41Z",
         "records": 100,
         "error": null
       },
@@ -4546,9 +4557,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-09T00:10:39Z",
+        "checkedAt": "2026-12-09T11:29:42Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T00:10:39Z",
+        "lastSuccessAt": "2026-12-09T11:29:42Z",
         "records": 76,
         "error": null
       }

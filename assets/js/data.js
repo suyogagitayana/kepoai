@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-05T19:17:53Z",
+  "updatedAt": "2026-12-09T00:10:39Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,61 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-770051fcb4709006d4",
+      "provider": "openai",
+      "date": "2026-12-08",
+      "category": "Security",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-cddc0d69c920af8bfe",
+      "provider": "openai",
+      "date": "2026-12-08",
+      "category": "News",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-f76a993427b0584d19",
+      "provider": "openai",
+      "date": "2026-12-08",
+      "category": "Company",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-17cfc7048d7b9b34b0",
+      "provider": "gemini",
+      "date": "2026-12-08",
+      "category": "API update",
+      "title": "Lyria RealTime deprecation",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-b90cf047bd8199706b",
+      "provider": "gemini",
+      "date": "2026-12-08",
+      "category": "Model release",
+      "title": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)",
+      "summary": "Official model launch announcement. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
     {
       "id": "auto-openai-83310263600ef2bd07",
       "provider": "openai",
@@ -3509,17 +3564,6 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-e3992b27e90c3a451c",
-      "provider": "gemini",
-      "date": "2026-01-15",
-      "category": "API update",
-      "title": "The gemini-2.5-flash-image-preview model has been shut down.",
-      "summary": "Official release notes update. Open the source for details.",
-      "url": "https://aistudio.google.com/docs/changelog#01-15-2026",
-      "source": "Gemini API release notes",
-      "automatic": true
-    },
-    {
       "id": "auto-gemini-cdb32ba3eb065d2f19",
       "provider": "gemini",
       "date": "2026-01-15",
@@ -4461,7 +4505,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-05T19:17:53Z",
+    "generatedAt": "2026-12-09T00:10:39Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4469,9 +4513,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-05T19:17:52Z",
+        "checkedAt": "2026-12-09T00:10:39Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T19:17:52Z",
+        "lastSuccessAt": "2026-12-09T00:10:39Z",
         "records": 100,
         "error": null
       },
@@ -4480,9 +4524,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-05T19:17:52Z",
+        "checkedAt": "2026-12-09T00:10:39Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T19:17:52Z",
+        "lastSuccessAt": "2026-12-09T00:10:39Z",
         "records": 24,
         "error": null
       },
@@ -4491,9 +4535,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-05T19:17:52Z",
+        "checkedAt": "2026-12-09T00:10:39Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T19:17:52Z",
+        "lastSuccessAt": "2026-12-09T00:10:39Z",
         "records": 100,
         "error": null
       },
@@ -4502,9 +4546,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-05T19:17:53Z",
+        "checkedAt": "2026-12-09T00:10:39Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-05T19:17:53Z",
+        "lastSuccessAt": "2026-12-09T00:10:39Z",
         "records": 76,
         "error": null
       }

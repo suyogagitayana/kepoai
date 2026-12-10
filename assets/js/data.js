@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-10T03:08:23Z",
+  "updatedAt": "2026-12-10T18:19:05Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,61 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-88f35a6d35ac4414d9",
+      "provider": "openai",
+      "date": "2026-12-10",
+      "category": "News",
+      "title": "Investing in San Francisco",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-b661a4f66c9123f0bd",
+      "provider": "openai",
+      "date": "2026-12-10",
+      "category": "News",
+      "title": "Honoring human rights defenders",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-5bfacb81bdc99751dd",
+      "provider": "gemini",
+      "date": "2026-12-10",
+      "category": "API update",
+      "title": "Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-4d7b2fc7c1571e1d29",
+      "provider": "gemini",
+      "date": "2026-12-10",
+      "category": "API update",
+      "title": "Gemini Transcribe 1 (gemini-transcribe-1)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-9108ec804edc651549",
+      "provider": "gemini",
+      "date": "2026-12-10",
+      "category": "API update",
+      "title": "Gemini Omni 1.1 Flash deprecation",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
     {
       "id": "auto-openai-9c80d13ee1c50f11d4",
       "provider": "openai",
@@ -4549,7 +4604,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-10T03:08:23Z",
+    "generatedAt": "2026-12-10T18:19:05Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4557,9 +4612,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-10T03:08:22Z",
+        "checkedAt": "2026-12-10T18:19:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T03:08:22Z",
+        "lastSuccessAt": "2026-12-10T18:19:04Z",
         "records": 100,
         "error": null
       },
@@ -4568,9 +4623,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-10T03:08:22Z",
+        "checkedAt": "2026-12-10T18:19:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T03:08:22Z",
+        "lastSuccessAt": "2026-12-10T18:19:04Z",
         "records": 24,
         "error": null
       },
@@ -4579,9 +4634,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-10T03:08:22Z",
+        "checkedAt": "2026-12-10T18:19:04Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T03:08:22Z",
+        "lastSuccessAt": "2026-12-10T18:19:04Z",
         "records": 100,
         "error": null
       },
@@ -4590,9 +4645,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-10T03:08:23Z",
+        "checkedAt": "2026-12-10T18:19:05Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T03:08:23Z",
+        "lastSuccessAt": "2026-12-10T18:19:05Z",
         "records": 76,
         "error": null
       }

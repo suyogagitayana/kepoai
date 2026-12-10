@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-09T11:29:42Z",
+  "updatedAt": "2026-12-10T03:08:23Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,39 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-9c80d13ee1c50f11d4",
+      "provider": "openai",
+      "date": "2026-12-09",
+      "category": "News",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-15cd6e97dcedf0d152",
+      "provider": "openai",
+      "date": "2026-12-09",
+      "category": "News",
+      "title": "How much water and electricity does AI use?",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-dbd040002db3e46b6f",
+      "provider": "openai",
+      "date": "2026-12-09",
+      "category": "News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-770051fcb4709006d4",
       "provider": "openai",
@@ -4516,7 +4549,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-09T11:29:42Z",
+    "generatedAt": "2026-12-10T03:08:23Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4524,9 +4557,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-09T11:29:41Z",
+        "checkedAt": "2026-12-10T03:08:22Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T11:29:41Z",
+        "lastSuccessAt": "2026-12-10T03:08:22Z",
         "records": 100,
         "error": null
       },
@@ -4535,9 +4568,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-09T11:29:41Z",
+        "checkedAt": "2026-12-10T03:08:22Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T11:29:41Z",
+        "lastSuccessAt": "2026-12-10T03:08:22Z",
         "records": 24,
         "error": null
       },
@@ -4546,9 +4579,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-09T11:29:41Z",
+        "checkedAt": "2026-12-10T03:08:22Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T11:29:41Z",
+        "lastSuccessAt": "2026-12-10T03:08:22Z",
         "records": 100,
         "error": null
       },
@@ -4557,9 +4590,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-09T11:29:42Z",
+        "checkedAt": "2026-12-10T03:08:23Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-09T11:29:42Z",
+        "lastSuccessAt": "2026-12-10T03:08:23Z",
         "records": 76,
         "error": null
       }

@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-10T18:19:05Z",
+  "updatedAt": "2026-12-11T09:45:00Z",
   "providers": [
     {
       "id": "openai",
@@ -55,6 +55,17 @@ window.MODEL_WATCH_DATA = {
   ],
   "updates": [
     {
+      "id": "auto-openai-423dc07b32b43a54d3",
+      "provider": "openai",
+      "date": "2026-12-10",
+      "category": "Research",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-88f35a6d35ac4414d9",
       "provider": "openai",
       "date": "2026-12-10",
@@ -73,6 +84,17 @@ window.MODEL_WATCH_DATA = {
       "title": "Honoring human rights defenders",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-052e0c3a6ada76cf72",
+      "provider": "openai",
+      "date": "2026-12-10",
+      "category": "News",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/policies/au-privacy-information",
       "source": "OpenAI",
       "automatic": true
     },
@@ -107,6 +129,17 @@ window.MODEL_WATCH_DATA = {
       "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#12-10-2026",
       "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-347badec9817859f76",
+      "provider": "claude",
+      "date": "2026-12-10",
+      "category": "News",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
       "automatic": true
     },
     {
@@ -4604,7 +4637,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-10T18:19:05Z",
+    "generatedAt": "2026-12-11T09:45:00Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4612,9 +4645,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-10T18:19:04Z",
+        "checkedAt": "2026-12-11T09:45:00Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T18:19:04Z",
+        "lastSuccessAt": "2026-12-11T09:45:00Z",
         "records": 100,
         "error": null
       },
@@ -4623,9 +4656,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-10T18:19:04Z",
+        "checkedAt": "2026-12-11T09:45:00Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T18:19:04Z",
+        "lastSuccessAt": "2026-12-11T09:45:00Z",
         "records": 24,
         "error": null
       },
@@ -4634,9 +4667,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-10T18:19:04Z",
+        "checkedAt": "2026-12-11T09:45:00Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T18:19:04Z",
+        "lastSuccessAt": "2026-12-11T09:45:00Z",
         "records": 100,
         "error": null
       },
@@ -4645,9 +4678,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-10T18:19:05Z",
+        "checkedAt": "2026-12-11T09:45:00Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-10T18:19:05Z",
+        "lastSuccessAt": "2026-12-11T09:45:00Z",
         "records": 76,
         "error": null
       }

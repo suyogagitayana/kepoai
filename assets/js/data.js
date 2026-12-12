@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-11T09:45:00Z",
+  "updatedAt": "2026-12-12T03:25:05Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,39 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-c57d3d86834f698c04",
+      "provider": "openai",
+      "date": "2026-12-11",
+      "category": "Model release",
+      "title": "Introducing GPT\u20116.3 Astra",
+      "summary": "Official model launch announcement. Open the source for details.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-fe4b0ee888e3b888f0",
+      "provider": "openai",
+      "date": "2026-12-11",
+      "category": "News",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-791cd4c2660e448e04",
+      "provider": "gemini",
+      "date": "2026-12-11",
+      "category": "API update",
+      "title": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-11-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
     {
       "id": "auto-openai-423dc07b32b43a54d3",
       "provider": "openai",
@@ -763,7 +796,7 @@ window.MODEL_WATCH_DATA = {
       "provider": "openai",
       "date": "2026-11-18",
       "category": "News",
-      "title": "The Silent Consensus",
+      "title": "The silent consensus",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/the-silent-consensus",
       "source": "OpenAI",
@@ -4637,7 +4670,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-11T09:45:00Z",
+    "generatedAt": "2026-12-12T03:25:05Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4645,9 +4678,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-11T09:45:00Z",
+        "checkedAt": "2026-12-12T03:25:03Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-11T09:45:00Z",
+        "lastSuccessAt": "2026-12-12T03:25:03Z",
         "records": 100,
         "error": null
       },
@@ -4656,9 +4689,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-11T09:45:00Z",
+        "checkedAt": "2026-12-12T03:25:03Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-11T09:45:00Z",
+        "lastSuccessAt": "2026-12-12T03:25:03Z",
         "records": 24,
         "error": null
       },
@@ -4667,9 +4700,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-11T09:45:00Z",
+        "checkedAt": "2026-12-12T03:25:03Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-11T09:45:00Z",
+        "lastSuccessAt": "2026-12-12T03:25:03Z",
         "records": 100,
         "error": null
       },
@@ -4678,9 +4711,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-11T09:45:00Z",
+        "checkedAt": "2026-12-12T03:25:05Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-11T09:45:00Z",
+        "lastSuccessAt": "2026-12-12T03:25:05Z",
         "records": 76,
         "error": null
       }

@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-12T19:42:10Z",
+  "updatedAt": "2026-12-15T12:41:55Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,83 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-c8f6f4d6f6284cee7d",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "Company",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-83a4082ced61cc446c",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "News",
+      "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-693dcc009acbf643d2",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "API update",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-d1de9f53b58f85bd34",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "News",
+      "title": "Meet Skydive",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-26c2b0d8bd283da6f0",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "News",
+      "title": "Is insurance the answer?",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-c8d3ad6a42ec393686",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "News",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-7187dcca76cc4899b8",
+      "provider": "openai",
+      "date": "2026-12-14",
+      "category": "News",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-c57d3d86834f698c04",
       "provider": "openai",
@@ -4679,7 +4756,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-12T19:42:10Z",
+    "generatedAt": "2026-12-15T12:41:55Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4687,9 +4764,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-12T19:42:10Z",
+        "checkedAt": "2026-12-15T12:41:55Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-12T19:42:10Z",
+        "lastSuccessAt": "2026-12-15T12:41:55Z",
         "records": 100,
         "error": null
       },
@@ -4698,9 +4775,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-12T19:42:10Z",
+        "checkedAt": "2026-12-15T12:41:55Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-12T19:42:10Z",
+        "lastSuccessAt": "2026-12-15T12:41:55Z",
         "records": 24,
         "error": null
       },
@@ -4709,9 +4786,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-12T19:42:10Z",
+        "checkedAt": "2026-12-15T12:41:55Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-12T19:42:10Z",
+        "lastSuccessAt": "2026-12-15T12:41:55Z",
         "records": 100,
         "error": null
       },
@@ -4720,9 +4797,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-12T19:42:10Z",
+        "checkedAt": "2026-12-15T12:41:55Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-12T19:42:10Z",
+        "lastSuccessAt": "2026-12-15T12:41:55Z",
         "records": 77,
         "error": null
       }

@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-16T06:35:10Z",
+  "updatedAt": "2026-12-16T17:58:50Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,39 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-76faf5b17bb3e468ea",
+      "provider": "openai",
+      "date": "2026-12-16",
+      "category": "News",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-8b2fc45ff640e000f3",
+      "provider": "openai",
+      "date": "2026-12-16",
+      "category": "News",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-17e492decad002ecdd",
+      "provider": "claude",
+      "date": "2026-12-16",
+      "category": "News",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic",
+      "automatic": true
+    },
     {
       "id": "auto-openai-e940c2b77dc36c15dc",
       "provider": "openai",
@@ -126,6 +159,17 @@ window.MODEL_WATCH_DATA = {
       "date": "2026-12-15",
       "category": "API update",
       "title": "Gemini Decision 2 (gemini-decision-2)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-d73f3f310640a2ffa6",
+      "provider": "gemini",
+      "date": "2026-12-15",
+      "category": "API update",
+      "title": "Gemini 4 Argon deprecation",
       "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
       "source": "Gemini API release notes",
@@ -4844,7 +4888,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-16T06:35:10Z",
+    "generatedAt": "2026-12-16T17:58:50Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4852,9 +4896,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-16T06:35:10Z",
+        "checkedAt": "2026-12-16T17:58:50Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T06:35:10Z",
+        "lastSuccessAt": "2026-12-16T17:58:50Z",
         "records": 100,
         "error": null
       },
@@ -4863,9 +4907,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-16T06:35:10Z",
+        "checkedAt": "2026-12-16T17:58:50Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T06:35:10Z",
+        "lastSuccessAt": "2026-12-16T17:58:50Z",
         "records": 24,
         "error": null
       },
@@ -4874,9 +4918,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-16T06:35:10Z",
+        "checkedAt": "2026-12-16T17:58:50Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T06:35:10Z",
+        "lastSuccessAt": "2026-12-16T17:58:50Z",
         "records": 100,
         "error": null
       },
@@ -4885,9 +4929,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-16T06:35:10Z",
+        "checkedAt": "2026-12-16T17:58:50Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T06:35:10Z",
+        "lastSuccessAt": "2026-12-16T17:58:50Z",
         "records": 77,
         "error": null
       }

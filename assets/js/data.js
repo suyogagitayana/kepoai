@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-15T12:41:55Z",
+  "updatedAt": "2026-12-16T06:35:10Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,105 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-e940c2b77dc36c15dc",
+      "provider": "openai",
+      "date": "2026-12-15",
+      "category": "News",
+      "title": "The judgement bubble",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-417776f55fd3e74329",
+      "provider": "openai",
+      "date": "2026-12-15",
+      "category": "News",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-38f7821684ed7d2bd2",
+      "provider": "openai",
+      "date": "2026-12-15",
+      "category": "Research",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-7a055e63be607331b9",
+      "provider": "openai",
+      "date": "2026-12-15",
+      "category": "Company",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-203d95869b332056b6",
+      "provider": "gemini",
+      "date": "2026-12-15",
+      "category": "API update",
+      "title": "Lyria RealTime shutdown",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-dda3eaa2c94416732c",
+      "provider": "gemini",
+      "date": "2026-12-15",
+      "category": "API update",
+      "title": "Lyria 4 (lyria-4) generally available (GA)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-eb0b3def703462a55c",
+      "provider": "gemini",
+      "date": "2026-12-15",
+      "category": "API update",
+      "title": "Gemini Decision 2 (gemini-decision-2)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-fc45a8dbf5abfd279b",
+      "provider": "claude",
+      "date": "2026-12-15",
+      "category": "News",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source": "Anthropic",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-ffba5684735b0d81e4",
+      "provider": "claude",
+      "date": "2026-12-15",
+      "category": "News",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia\u2019s war in Ukraine",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source": "Anthropic",
+      "automatic": true
+    },
     {
       "id": "auto-openai-c8f6f4d6f6284cee7d",
       "provider": "openai",
@@ -3729,17 +3828,6 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-9d699c1af1c8d19dee",
-      "provider": "gemini",
-      "date": "2026-02-26",
-      "category": "API update",
-      "title": "Deprecation announcement: Gemini 3 Pro Preview (gemini-3-pro-preview) will",
-      "summary": "Official release notes update. Open the source for details.",
-      "url": "https://aistudio.google.com/docs/changelog#02-26-2026",
-      "source": "Gemini API release notes",
-      "automatic": true
-    },
-    {
       "id": "auto-gemini-4fd3ed9949036c74c0",
       "provider": "gemini",
       "date": "2026-02-19",
@@ -4756,7 +4844,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-15T12:41:55Z",
+    "generatedAt": "2026-12-16T06:35:10Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4764,9 +4852,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-15T12:41:55Z",
+        "checkedAt": "2026-12-16T06:35:10Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-15T12:41:55Z",
+        "lastSuccessAt": "2026-12-16T06:35:10Z",
         "records": 100,
         "error": null
       },
@@ -4775,9 +4863,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-15T12:41:55Z",
+        "checkedAt": "2026-12-16T06:35:10Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-15T12:41:55Z",
+        "lastSuccessAt": "2026-12-16T06:35:10Z",
         "records": 24,
         "error": null
       },
@@ -4786,9 +4874,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-15T12:41:55Z",
+        "checkedAt": "2026-12-16T06:35:10Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-15T12:41:55Z",
+        "lastSuccessAt": "2026-12-16T06:35:10Z",
         "records": 100,
         "error": null
       },
@@ -4797,9 +4885,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-15T12:41:55Z",
+        "checkedAt": "2026-12-16T06:35:10Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-15T12:41:55Z",
+        "lastSuccessAt": "2026-12-16T06:35:10Z",
         "records": 77,
         "error": null
       }

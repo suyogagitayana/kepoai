@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T13:10:57Z",
+  "updatedAt": "2026-12-17T18:28:07Z",
   "providers": [
     {
       "id": "openai",
@@ -63,6 +63,28 @@ window.MODEL_WATCH_DATA = {
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-920d856ae8b755e9be",
+      "provider": "openai",
+      "date": "2026-12-17",
+      "category": "News",
+      "title": "Global post-election report",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-9d3afa41ae9ae6515e",
+      "provider": "claude",
+      "date": "2026-12-17",
+      "category": "News",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
       "automatic": true
     },
     {
@@ -4921,7 +4943,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-17T13:10:57Z",
+    "generatedAt": "2026-12-17T18:28:07Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4929,9 +4951,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-17T13:10:57Z",
+        "checkedAt": "2026-12-17T18:28:07Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T13:10:57Z",
+        "lastSuccessAt": "2026-12-17T18:28:07Z",
         "records": 100,
         "error": null
       },
@@ -4940,9 +4962,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-17T13:10:57Z",
+        "checkedAt": "2026-12-17T18:28:07Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T13:10:57Z",
+        "lastSuccessAt": "2026-12-17T18:28:07Z",
         "records": 24,
         "error": null
       },
@@ -4951,9 +4973,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-17T13:10:57Z",
+        "checkedAt": "2026-12-17T18:28:06Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T13:10:57Z",
+        "lastSuccessAt": "2026-12-17T18:28:06Z",
         "records": 100,
         "error": null
       },
@@ -4962,9 +4984,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-17T13:10:57Z",
+        "checkedAt": "2026-12-17T18:28:07Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T13:10:57Z",
+        "lastSuccessAt": "2026-12-17T18:28:07Z",
         "records": 77,
         "error": null
       }

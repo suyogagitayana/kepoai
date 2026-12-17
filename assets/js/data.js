@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-16T17:58:50Z",
+  "updatedAt": "2026-12-17T00:08:14Z",
   "providers": [
     {
       "id": "openai",
@@ -74,6 +74,39 @@ window.MODEL_WATCH_DATA = {
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-1dfa0621105e9caa92",
+      "provider": "gemini",
+      "date": "2026-12-16",
+      "category": "API update",
+      "title": "Live Interactions API (WebRTC and WebSocket)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-16-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-e8473e46ca44b52c85",
+      "provider": "gemini",
+      "date": "2026-12-16",
+      "category": "API update",
+      "title": "Gemini Live Duplex 1 (gemini-live-duplex-1)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-16-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-a920d125aa0bcc3fad",
+      "provider": "gemini",
+      "date": "2026-12-16",
+      "category": "API update",
+      "title": "Gemini Live 1 (gemini-live-1) generally available (GA)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-16-2026",
+      "source": "Gemini API release notes",
       "automatic": true
     },
     {
@@ -3828,17 +3861,6 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-8ab095684b54e191c6",
-      "provider": "gemini",
-      "date": "2026-03-10",
-      "category": "API update",
-      "title": "Deprecation announcement: The gemini-2.5-flash-lite-preview-09-2025 model",
-      "summary": "Official release notes update. Open the source for details.",
-      "url": "https://aistudio.google.com/docs/changelog#03-10-2026",
-      "source": "Gemini API release notes",
-      "automatic": true
-    },
-    {
       "id": "auto-gemini-78a03bbf04dc21f1a6",
       "provider": "gemini",
       "date": "2026-03-09",
@@ -4888,7 +4910,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-16T17:58:50Z",
+    "generatedAt": "2026-12-17T00:08:14Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4896,9 +4918,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-16T17:58:50Z",
+        "checkedAt": "2026-12-17T00:08:11Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T17:58:50Z",
+        "lastSuccessAt": "2026-12-17T00:08:11Z",
         "records": 100,
         "error": null
       },
@@ -4907,9 +4929,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-16T17:58:50Z",
+        "checkedAt": "2026-12-17T00:08:11Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T17:58:50Z",
+        "lastSuccessAt": "2026-12-17T00:08:11Z",
         "records": 24,
         "error": null
       },
@@ -4918,9 +4940,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-16T17:58:50Z",
+        "checkedAt": "2026-12-17T00:08:11Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T17:58:50Z",
+        "lastSuccessAt": "2026-12-17T00:08:11Z",
         "records": 100,
         "error": null
       },
@@ -4929,9 +4951,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-16T17:58:50Z",
+        "checkedAt": "2026-12-17T00:08:14Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-16T17:58:50Z",
+        "lastSuccessAt": "2026-12-17T00:08:14Z",
         "records": 77,
         "error": null
       }

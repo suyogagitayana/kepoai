@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T00:08:14Z",
+  "updatedAt": "2026-12-17T13:10:57Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,17 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-8ff54399cd16140d5f",
+      "provider": "openai",
+      "date": "2026-12-17",
+      "category": "News",
+      "title": "PerfectTed is making AI everyone\u2019s advantage",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-76faf5b17bb3e468ea",
       "provider": "openai",
@@ -4910,7 +4921,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-17T00:08:14Z",
+    "generatedAt": "2026-12-17T13:10:57Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4918,9 +4929,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-17T00:08:11Z",
+        "checkedAt": "2026-12-17T13:10:57Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T00:08:11Z",
+        "lastSuccessAt": "2026-12-17T13:10:57Z",
         "records": 100,
         "error": null
       },
@@ -4929,9 +4940,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-17T00:08:11Z",
+        "checkedAt": "2026-12-17T13:10:57Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T00:08:11Z",
+        "lastSuccessAt": "2026-12-17T13:10:57Z",
         "records": 24,
         "error": null
       },
@@ -4940,9 +4951,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-17T00:08:11Z",
+        "checkedAt": "2026-12-17T13:10:57Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T00:08:11Z",
+        "lastSuccessAt": "2026-12-17T13:10:57Z",
         "records": 100,
         "error": null
       },
@@ -4951,9 +4962,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-17T00:08:14Z",
+        "checkedAt": "2026-12-17T13:10:57Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T00:08:14Z",
+        "lastSuccessAt": "2026-12-17T13:10:57Z",
         "records": 77,
         "error": null
       }

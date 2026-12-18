@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-18T16:16:22Z",
+  "updatedAt": "2026-12-18T20:37:19Z",
   "providers": [
     {
       "id": "openai",
@@ -55,6 +55,28 @@ window.MODEL_WATCH_DATA = {
   ],
   "updates": [
     {
+      "id": "auto-openai-54134ad76e9c966eb0",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "Research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-b60ba0b2ce90132586",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "News",
+      "title": "Market beyond your means",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-8222839ead07769248",
       "provider": "openai",
       "date": "2026-12-18",
@@ -62,6 +84,17 @@ window.MODEL_WATCH_DATA = {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-89f04de3b911b33443",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "Engineering",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI",
       "automatic": true
     },
@@ -4976,7 +5009,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-18T16:16:22Z",
+    "generatedAt": "2026-12-18T20:37:19Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4984,9 +5017,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-18T16:16:21Z",
+        "checkedAt": "2026-12-18T20:37:17Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T16:16:21Z",
+        "lastSuccessAt": "2026-12-18T20:37:17Z",
         "records": 100,
         "error": null
       },
@@ -4995,9 +5028,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-18T16:16:22Z",
+        "checkedAt": "2026-12-18T20:37:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T16:16:22Z",
+        "lastSuccessAt": "2026-12-18T20:37:18Z",
         "records": 24,
         "error": null
       },
@@ -5006,9 +5039,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-18T16:16:22Z",
+        "checkedAt": "2026-12-18T20:37:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T16:16:22Z",
+        "lastSuccessAt": "2026-12-18T20:37:18Z",
         "records": 100,
         "error": null
       },
@@ -5017,9 +5050,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-18T16:16:22Z",
+        "checkedAt": "2026-12-18T20:37:19Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T16:16:22Z",
+        "lastSuccessAt": "2026-12-18T20:37:19Z",
         "records": 77,
         "error": null
       }

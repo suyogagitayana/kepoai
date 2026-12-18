@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-17T18:28:07Z",
+  "updatedAt": "2026-12-18T16:16:22Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,39 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-8222839ead07769248",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-4157b80010832ba591",
+      "provider": "gemini",
+      "date": "2026-12-18",
+      "category": "API update",
+      "title": "Gemini Helium (gemini-helium) generally available (GA)",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-gemini-c3c2682b153ad9f581",
+      "provider": "gemini",
+      "date": "2026-12-18",
+      "category": "API update",
+      "title": "Automatic (AUTO) video processing mode",
+      "summary": "Official release notes update. Open the source for details.",
+      "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
+      "source": "Gemini API release notes",
+      "automatic": true
+    },
     {
       "id": "auto-openai-8ff54399cd16140d5f",
       "provider": "openai",
@@ -4943,7 +4976,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-17T18:28:07Z",
+    "generatedAt": "2026-12-18T16:16:22Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -4951,9 +4984,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-17T18:28:07Z",
+        "checkedAt": "2026-12-18T16:16:21Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T18:28:07Z",
+        "lastSuccessAt": "2026-12-18T16:16:21Z",
         "records": 100,
         "error": null
       },
@@ -4962,9 +4995,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-17T18:28:07Z",
+        "checkedAt": "2026-12-18T16:16:22Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T18:28:07Z",
+        "lastSuccessAt": "2026-12-18T16:16:22Z",
         "records": 24,
         "error": null
       },
@@ -4973,9 +5006,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-17T18:28:06Z",
+        "checkedAt": "2026-12-18T16:16:22Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T18:28:06Z",
+        "lastSuccessAt": "2026-12-18T16:16:22Z",
         "records": 100,
         "error": null
       },
@@ -4984,9 +5017,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-17T18:28:07Z",
+        "checkedAt": "2026-12-18T16:16:22Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-17T18:28:07Z",
+        "lastSuccessAt": "2026-12-18T16:16:22Z",
         "records": 77,
         "error": null
       }

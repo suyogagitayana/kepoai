@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-18T20:37:19Z",
+  "updatedAt": "2026-12-19T00:32:19Z",
   "providers": [
     {
       "id": "openai",
@@ -66,6 +66,17 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
+      "id": "auto-openai-af83dc6fda1210ca63",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "News",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-b60ba0b2ce90132586",
       "provider": "openai",
       "date": "2026-12-18",
@@ -95,6 +106,17 @@ window.MODEL_WATCH_DATA = {
       "title": "How we built Intelligent UI in ChatGPT",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-520de9abe5e4a605a6",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "News",
+      "title": "From better models to faster inference with Etched",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "automatic": true
     },
@@ -5009,7 +5031,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-18T20:37:19Z",
+    "generatedAt": "2026-12-19T00:32:19Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5017,9 +5039,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-18T20:37:17Z",
+        "checkedAt": "2026-12-19T00:32:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T20:37:17Z",
+        "lastSuccessAt": "2026-12-19T00:32:18Z",
         "records": 100,
         "error": null
       },
@@ -5028,9 +5050,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-18T20:37:18Z",
+        "checkedAt": "2026-12-19T00:32:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T20:37:18Z",
+        "lastSuccessAt": "2026-12-19T00:32:18Z",
         "records": 24,
         "error": null
       },
@@ -5039,9 +5061,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-18T20:37:18Z",
+        "checkedAt": "2026-12-19T00:32:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T20:37:18Z",
+        "lastSuccessAt": "2026-12-19T00:32:18Z",
         "records": 100,
         "error": null
       },
@@ -5050,9 +5072,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-18T20:37:19Z",
+        "checkedAt": "2026-12-19T00:32:19Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-18T20:37:19Z",
+        "lastSuccessAt": "2026-12-19T00:32:19Z",
         "records": 77,
         "error": null
       }

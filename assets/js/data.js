@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-19T00:32:19Z",
+  "updatedAt": "2026-12-19T06:15:52Z",
   "providers": [
     {
       "id": "openai",
@@ -110,6 +110,17 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
+      "id": "auto-openai-f50220823d07ed7317",
+      "provider": "openai",
+      "date": "2026-12-18",
+      "category": "News",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-520de9abe5e4a605a6",
       "provider": "openai",
       "date": "2026-12-18",
@@ -140,6 +151,17 @@ window.MODEL_WATCH_DATA = {
       "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#12-18-2026",
       "source": "Gemini API release notes",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-7e998223e77e9ac077",
+      "provider": "claude",
+      "date": "2026-12-18",
+      "category": "News",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
       "automatic": true
     },
     {
@@ -869,11 +891,11 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-b9d92a05112f6a08fb",
+      "id": "auto-gemini-4a7b75533e4f233115",
       "provider": "gemini",
       "date": "2026-12-01",
       "category": "API update",
-      "title": "Gemini 4 Carbon and Gemini 4 Argon standard pricing",
+      "title": "Gemini Carbon and Gemini 4 Argon standard pricing",
       "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#12-01-2026",
       "source": "Gemini API release notes",
@@ -1254,12 +1276,12 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-b6f4dec24c1c0ec043",
+      "id": "auto-gemini-923ae35b79e57231c2",
       "provider": "gemini",
       "date": "2026-11-18",
-      "category": "Model release",
-      "title": "Gemini 4 Neon (gemini-4-neon) generally available (GA)",
-      "summary": "Official model launch announcement. Open the source for details.",
+      "category": "API update",
+      "title": "Gemini Neon (gemini-4-neon) generally available (GA)",
+      "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#11-18-2026",
       "source": "Gemini API release notes",
       "automatic": true
@@ -1562,12 +1584,12 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-13b799374c0548c22b",
+      "id": "auto-gemini-8538e6e060f66037f5",
       "provider": "gemini",
       "date": "2026-11-12",
-      "category": "Model release",
-      "title": "Gemini 4 Hydrogen (gemini-4-hydrogen) generally available (GA)",
-      "summary": "Official model launch announcement. Open the source for details.",
+      "category": "API update",
+      "title": "Gemini Hydrogen (gemini-4-hydrogen) generally available (GA)",
+      "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#11-12-2026",
       "source": "Gemini API release notes",
       "automatic": true
@@ -1672,12 +1694,12 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
-      "id": "auto-gemini-265e8dfcce10ec1212",
+      "id": "auto-gemini-52100d773d883ea7ce",
       "provider": "gemini",
       "date": "2026-11-10",
-      "category": "Model release",
-      "title": "Gemini 4 Carbon (gemini-4-carbon) generally available (GA)",
-      "summary": "Official model launch announcement. Open the source for details.",
+      "category": "API update",
+      "title": "Gemini Carbon (gemini-4-carbon) generally available (GA)",
+      "summary": "Official release notes update. Open the source for details.",
       "url": "https://aistudio.google.com/docs/changelog#11-10-2026",
       "source": "Gemini API release notes",
       "automatic": true
@@ -5031,7 +5053,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-19T00:32:19Z",
+    "generatedAt": "2026-12-19T06:15:52Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5039,9 +5061,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-19T00:32:18Z",
+        "checkedAt": "2026-12-19T06:15:51Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-19T00:32:18Z",
+        "lastSuccessAt": "2026-12-19T06:15:51Z",
         "records": 100,
         "error": null
       },
@@ -5050,9 +5072,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-19T00:32:18Z",
+        "checkedAt": "2026-12-19T06:15:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-19T00:32:18Z",
+        "lastSuccessAt": "2026-12-19T06:15:52Z",
         "records": 24,
         "error": null
       },
@@ -5061,9 +5083,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-19T00:32:18Z",
+        "checkedAt": "2026-12-19T06:15:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-19T00:32:18Z",
+        "lastSuccessAt": "2026-12-19T06:15:52Z",
         "records": 100,
         "error": null
       },
@@ -5072,9 +5094,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-19T00:32:19Z",
+        "checkedAt": "2026-12-19T06:15:52Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-19T00:32:19Z",
+        "lastSuccessAt": "2026-12-19T06:15:52Z",
         "records": 77,
         "error": null
       }

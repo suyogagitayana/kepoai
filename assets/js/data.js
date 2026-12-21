@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-20T01:00:25Z",
+  "updatedAt": "2026-12-21T19:01:12Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,50 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-fe493909a6ef743a0b",
+      "provider": "openai",
+      "date": "2026-12-21",
+      "category": "News",
+      "title": "The next generation of game development",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-949dba63caa34ca8cc",
+      "provider": "openai",
+      "date": "2026-12-21",
+      "category": "News",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-93869b4c19c8fb67c0",
+      "provider": "openai",
+      "date": "2026-12-21",
+      "category": "News",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-af83fe3e9dd3226e49",
+      "provider": "claude",
+      "date": "2026-12-21",
+      "category": "News",
+      "title": "Updating Claude\u2019s constitution",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic",
+      "automatic": true
+    },
     {
       "id": "auto-openai-54134ad76e9c966eb0",
       "provider": "openai",
@@ -5062,7 +5106,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-20T01:00:25Z",
+    "generatedAt": "2026-12-21T19:01:12Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5070,9 +5114,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-20T01:00:24Z",
+        "checkedAt": "2026-12-21T19:01:11Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-20T01:00:24Z",
+        "lastSuccessAt": "2026-12-21T19:01:11Z",
         "records": 100,
         "error": null
       },
@@ -5081,9 +5125,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-20T01:00:25Z",
+        "checkedAt": "2026-12-21T19:01:11Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-20T01:00:25Z",
+        "lastSuccessAt": "2026-12-21T19:01:11Z",
         "records": 24,
         "error": null
       },
@@ -5092,9 +5136,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-20T01:00:25Z",
+        "checkedAt": "2026-12-21T19:01:11Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-20T01:00:25Z",
+        "lastSuccessAt": "2026-12-21T19:01:11Z",
         "records": 100,
         "error": null
       },
@@ -5103,9 +5147,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-20T01:00:25Z",
+        "checkedAt": "2026-12-21T19:01:12Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-20T01:00:25Z",
+        "lastSuccessAt": "2026-12-21T19:01:12Z",
         "records": 78,
         "error": null
       }

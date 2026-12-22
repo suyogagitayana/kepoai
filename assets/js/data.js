@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-22T16:49:35Z",
+  "updatedAt": "2026-12-22T22:00:35Z",
   "providers": [
     {
       "id": "openai",
@@ -55,6 +55,17 @@ window.MODEL_WATCH_DATA = {
   ],
   "updates": [
     {
+      "id": "auto-openai-0a65cab626ad30fa1c",
+      "provider": "openai",
+      "date": "2026-12-22",
+      "category": "News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-1091caf94ec50a5bb5",
       "provider": "openai",
       "date": "2026-12-22",
@@ -62,6 +73,17 @@ window.MODEL_WATCH_DATA = {
       "title": "Opening an OpenAI Office in Canada",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-4533b8241f945c2c71",
+      "provider": "openai",
+      "date": "2026-12-22",
+      "category": "News",
+      "title": "An update on OpenAI\u2019s approach to safety cases",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI",
       "automatic": true
     },
@@ -5172,7 +5194,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-22T16:49:35Z",
+    "generatedAt": "2026-12-22T22:00:35Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5180,9 +5202,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-22T16:49:34Z",
+        "checkedAt": "2026-12-22T22:00:34Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T16:49:34Z",
+        "lastSuccessAt": "2026-12-22T22:00:34Z",
         "records": 100,
         "error": null
       },
@@ -5191,9 +5213,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-22T16:49:34Z",
+        "checkedAt": "2026-12-22T22:00:35Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T16:49:34Z",
+        "lastSuccessAt": "2026-12-22T22:00:35Z",
         "records": 24,
         "error": null
       },
@@ -5202,9 +5224,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-22T16:49:34Z",
+        "checkedAt": "2026-12-22T22:00:34Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T16:49:34Z",
+        "lastSuccessAt": "2026-12-22T22:00:34Z",
         "records": 100,
         "error": null
       },
@@ -5213,9 +5235,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-22T16:49:35Z",
+        "checkedAt": "2026-12-22T22:00:35Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T16:49:35Z",
+        "lastSuccessAt": "2026-12-22T22:00:35Z",
         "records": 78,
         "error": null
       }

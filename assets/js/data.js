@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-22T01:28:42Z",
+  "updatedAt": "2026-12-22T16:49:35Z",
   "providers": [
     {
       "id": "openai",
@@ -54,6 +54,17 @@ window.MODEL_WATCH_DATA = {
     }
   ],
   "updates": [
+    {
+      "id": "auto-openai-1091caf94ec50a5bb5",
+      "provider": "openai",
+      "date": "2026-12-22",
+      "category": "Company",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "automatic": true
+    },
     {
       "id": "auto-openai-fe493909a6ef743a0b",
       "provider": "openai",
@@ -5161,7 +5172,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-22T01:28:42Z",
+    "generatedAt": "2026-12-22T16:49:35Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5169,9 +5180,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-22T01:28:41Z",
+        "checkedAt": "2026-12-22T16:49:34Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T01:28:41Z",
+        "lastSuccessAt": "2026-12-22T16:49:34Z",
         "records": 100,
         "error": null
       },
@@ -5180,9 +5191,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-22T01:28:41Z",
+        "checkedAt": "2026-12-22T16:49:34Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T01:28:41Z",
+        "lastSuccessAt": "2026-12-22T16:49:34Z",
         "records": 24,
         "error": null
       },
@@ -5191,9 +5202,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-22T01:28:41Z",
+        "checkedAt": "2026-12-22T16:49:34Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T01:28:41Z",
+        "lastSuccessAt": "2026-12-22T16:49:34Z",
         "records": 100,
         "error": null
       },
@@ -5202,9 +5213,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-22T01:28:42Z",
+        "checkedAt": "2026-12-22T16:49:35Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-22T01:28:42Z",
+        "lastSuccessAt": "2026-12-22T16:49:35Z",
         "records": 78,
         "error": null
       }

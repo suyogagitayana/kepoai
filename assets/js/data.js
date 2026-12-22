@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-21T19:01:12Z",
+  "updatedAt": "2026-12-22T01:28:42Z",
   "providers": [
     {
       "id": "openai",
@@ -77,6 +77,28 @@ window.MODEL_WATCH_DATA = {
       "automatic": true
     },
     {
+      "id": "auto-openai-447711acbccf778a5d",
+      "provider": "openai",
+      "date": "2026-12-21",
+      "category": "Model release",
+      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Official model launch announcement. Open the source for details.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-98219ba7ef86e3cc55",
+      "provider": "openai",
+      "date": "2026-12-21",
+      "category": "News",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
       "id": "auto-openai-93869b4c19c8fb67c0",
       "provider": "openai",
       "date": "2026-12-21",
@@ -95,6 +117,28 @@ window.MODEL_WATCH_DATA = {
       "title": "Updating Claude\u2019s constitution",
       "summary": "Official company update. Open the source for details.",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-c228d9e16cb26ac6f9",
+      "provider": "claude",
+      "date": "2026-12-21",
+      "category": "News",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "automatic": true
+    },
+    {
+      "id": "auto-claude-685660aaf1a71ca462",
+      "provider": "claude",
+      "date": "2026-12-21",
+      "category": "Model release",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "Official model launch announcement. Open the source for details.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Anthropic",
       "automatic": true
     },
@@ -557,6 +601,17 @@ window.MODEL_WATCH_DATA = {
       "title": "Honoring human rights defenders",
       "summary": "Official company update. Open the source for details.",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "automatic": true
+    },
+    {
+      "id": "auto-openai-843efa642138c67a67",
+      "provider": "openai",
+      "date": "2026-12-10",
+      "category": "News",
+      "title": "Firmware Vulnerability Research With Codex",
+      "summary": "Official company update. Open the source for details.",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
       "source": "OpenAI",
       "automatic": true
     },
@@ -5106,7 +5161,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-21T19:01:12Z",
+    "generatedAt": "2026-12-22T01:28:42Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5114,9 +5169,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-21T19:01:11Z",
+        "checkedAt": "2026-12-22T01:28:41Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-21T19:01:11Z",
+        "lastSuccessAt": "2026-12-22T01:28:41Z",
         "records": 100,
         "error": null
       },
@@ -5125,9 +5180,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-21T19:01:11Z",
+        "checkedAt": "2026-12-22T01:28:41Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-21T19:01:11Z",
+        "lastSuccessAt": "2026-12-22T01:28:41Z",
         "records": 24,
         "error": null
       },
@@ -5136,9 +5191,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-21T19:01:11Z",
+        "checkedAt": "2026-12-22T01:28:41Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-21T19:01:11Z",
+        "lastSuccessAt": "2026-12-22T01:28:41Z",
         "records": 100,
         "error": null
       },
@@ -5147,9 +5202,9 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-21T19:01:12Z",
+        "checkedAt": "2026-12-22T01:28:42Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-21T19:01:12Z",
+        "lastSuccessAt": "2026-12-22T01:28:42Z",
         "records": 78,
         "error": null
       }

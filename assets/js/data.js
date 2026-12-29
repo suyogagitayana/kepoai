@@ -1,7 +1,7 @@
 /* Public content collected at build time. No visitor data is stored. */
 window.MODEL_WATCH_DATA = {
   "version": 1,
-  "updatedAt": "2026-12-28T19:05:58Z",
+  "updatedAt": "2026-12-29T11:04:19Z",
   "providers": [
     {
       "id": "openai",
@@ -4523,6 +4523,15 @@ window.MODEL_WATCH_DATA = {
   ],
   "resets": [
     {
+      "date": "2026-12-29T00:00:00Z",
+      "type": "Global reset",
+      "title": "Codex global reset announcement",
+      "source": "AI IDE List archive",
+      "url": "https://aiidelist.com/codex-reset#observed-2137685978311720999",
+      "announcementUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+      "note": "Community observation. Third-party archive; confirm timing and eligibility in the original announcement."
+    },
+    {
       "date": "2026-12-28T00:04:56Z",
       "type": "Global reset",
       "title": "Codex global reset announcement",
@@ -5254,7 +5263,7 @@ window.MODEL_WATCH_DATA = {
   ],
   "contentMeta": {
     "version": 1,
-    "generatedAt": "2026-12-28T19:05:58Z",
+    "generatedAt": "2026-12-29T11:04:19Z",
     "intervalMinutes": 60,
     "sources": [
       {
@@ -5262,9 +5271,9 @@ window.MODEL_WATCH_DATA = {
         "label": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "kind": "official",
-        "checkedAt": "2026-12-28T19:05:58Z",
+        "checkedAt": "2026-12-29T11:04:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-28T19:05:58Z",
+        "lastSuccessAt": "2026-12-29T11:04:18Z",
         "records": 100,
         "error": null
       },
@@ -5273,9 +5282,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Anthropic News",
         "url": "https://www.anthropic.com/news",
         "kind": "official",
-        "checkedAt": "2026-12-28T19:05:58Z",
+        "checkedAt": "2026-12-29T11:04:19Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-28T19:05:58Z",
+        "lastSuccessAt": "2026-12-29T11:04:19Z",
         "records": 24,
         "error": null
       },
@@ -5284,9 +5293,9 @@ window.MODEL_WATCH_DATA = {
         "label": "Gemini API release notes",
         "url": "https://aistudio.google.com/docs/changelog.md",
         "kind": "official",
-        "checkedAt": "2026-12-28T19:05:58Z",
+        "checkedAt": "2026-12-29T11:04:18Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-28T19:05:58Z",
+        "lastSuccessAt": "2026-12-29T11:04:18Z",
         "records": 100,
         "error": null
       },
@@ -5295,10 +5304,10 @@ window.MODEL_WATCH_DATA = {
         "label": "AI IDE List reset archive",
         "url": "https://aiidelist.com/codex-reset",
         "kind": "archive",
-        "checkedAt": "2026-12-28T19:05:58Z",
+        "checkedAt": "2026-12-29T11:04:19Z",
         "status": "ok",
-        "lastSuccessAt": "2026-12-28T19:05:58Z",
-        "records": 81,
+        "lastSuccessAt": "2026-12-29T11:04:19Z",
+        "records": 82,
         "error": null
       }
     ]
